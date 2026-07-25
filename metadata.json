@@ -1,0 +1,6 @@
+{
+  "name": "마음 상담소",
+  "description": "지친 하루와 속상했던 마음을 털어놓으면 따뜻한 위로와 새로운 용기를 안겨주는 햇살 마음 상담소",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
